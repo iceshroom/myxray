@@ -379,7 +379,8 @@ cat > "$CLIENT_CONFIG_PATH" << EOF
 		"rules": [
 			{
 				"outboundTag": "direct",
-				"ip": ["geoip:private", "$SERVER_IP"]
+				"ip": ["geoip:private", "$SERVER_IP"],
+				"domain": ["api.deepseek.com", "deepseek.com", "chat.deepseek.com", "platform.deepseek.com"]
 			},
 			{
 				"outboundTag": "block",
