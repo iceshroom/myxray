@@ -326,7 +326,7 @@ cat > "$CLIENT_CONFIG_PATH" << EOF
 				],
 				"userLevel": 0,
 				"autoSystemRoutingTable": ["0.0.0.0/0", "::/0"],
-				"autoOutboundsInterface": "enp6s0"
+				"autoOutboundsInterface": "enp3s0"
 			},
 			"sniffing": {
 				"enabled": true,
