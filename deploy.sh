@@ -236,7 +236,7 @@ cat > /usr/local/etc/xray/config.json << EOF
 				"decryption": "$decryption_key"
 			},
 			"streamSettings": {
-				"network": "xhttp",
+				"method": "xhttp",
 				"xhttpSettings": {
 					"path": "/"
 				},
@@ -347,7 +347,7 @@ cat > "$CLIENT_CONFIG_PATH" << EOF
 				"level": 0
 			},
 			"streamSettings": {
-				"network": "xhttp",
+				"method": "xhttp",
 				"xhttpSettings": {
 					"path": "/"
 				},
